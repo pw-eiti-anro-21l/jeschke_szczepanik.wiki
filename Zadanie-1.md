@@ -17,9 +17,11 @@ ros2 run lab1 keyboard_reader
 
 ## Węzły
 ### keyboard_reader
-Węzeł publikuje wiadomości na temacie *param_topic*.
+Węzeł publikuje wiadomości na temacie *keyboard_reader*.
 Pierwsza wiadomość jest prośbą o podanie parametrów.
 Kolejne to litery odpowiadające wciśniętym klawiszom.
+Subskrybuje temat *param_topic* na którym przychodzi wiadomość z począrtkowymi parametrami.
 
 ### my_teleop
-
+Węzeł subskrybuje temat *keyboard_reader*, z którego odbiera informacje o wciśniętych klawiszach (oprócz pierwszej wiadomości).
+Odpowiada na prośbę o wysłanie parametrów na temacie *param_topic*, publikuje prędkości żółwia na temacie *turtle1/cmd_vel* po otrzymaniu wiadomości o wciśnięciu klawisza.
