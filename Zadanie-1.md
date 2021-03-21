@@ -14,3 +14,8 @@ ros2 run lab1 keyboard_reader
 ```
 ## Sterowanie:
 Żółw sterowany jest poprzez wciskanie odpowiednich klawiszy w konsoli z uruchomionym węzłem keyboard_reader
+
+## Węzły
+### keyboard_reader
+
+### my_teleop
