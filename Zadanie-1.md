@@ -17,5 +17,9 @@ ros2 run lab1 keyboard_reader
 
 ## Węzły
 ### keyboard_reader
+Węzeł publikuje wiadomości na temacie *param_topic*.
+Pierwsza wiadomość jest prośbą o podanie parametrów.
+Kolejne to litery odpowiadające wciśniętym klawiszom.
 
 ### my_teleop
+
