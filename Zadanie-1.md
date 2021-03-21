@@ -2,4 +2,15 @@
 [Lista zadań](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/wiki)
 ## Uruchomienie:
 1. Wszystkie węzły jednocześnie:
-    [[ros2 launch lab1 lab1.launch.py]]
+```
+ros2 launch lab1 lab1.launch.py
+```
+2. Pojedynczo:
+(węzeł my_teleop musi być uruchomiony przed węzłem keyboard_reader)
+```
+ros2 run turtlesim turtlesim_node
+ros2 run lab1 my_teleop
+ros2 run lab1 keyboard_reader
+```
+## Sterowanie:
+Żółw sterowany jest poprzez wciskanie odpowiednich klawiszy w konsoli z uruchomionym węzłem keyboard_reader
