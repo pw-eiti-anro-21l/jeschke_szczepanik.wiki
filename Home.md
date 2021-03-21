@@ -5,4 +5,4 @@ semestr: lato 2020
 - Kamil Szczepanik
 
 ### Zadania:
-- [Zadanie 1](https://www.youtube.com)
+- [Zadanie 1](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/wiki/Zadanie-1)
