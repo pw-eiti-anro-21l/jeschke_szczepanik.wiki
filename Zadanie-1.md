@@ -6,7 +6,7 @@
 ros2 launch lab1 lab1.launch.py
 ```
 2. Pojedynczo
-(węzeł my_teleop musi być uruchomiony przed węzłem keyboard_reader):
+(węzeł *my_teleop* musi być uruchomiony przed węzłem *keyboard_reader*):
 ```
 ros2 run turtlesim turtlesim_node
 ros2 run lab1 my_teleop
