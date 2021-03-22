@@ -1,3 +1,4 @@
+
 # Zadanie 1
 [Lista zadań](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/wiki)
 ## Uruchomienie:
@@ -25,3 +26,4 @@ Subskrybuje temat *param_topic* na którym przychodzi wiadomość z począrtkowy
 ### my_teleop
 Węzeł subskrybuje temat *keyboard_reader*, z którego odbiera informacje o wciśniętych klawiszach (oprócz pierwszej wiadomości).
 Odpowiada na prośbę o wysłanie parametrów na temacie *param_topic*, publikuje prędkości żółwia na temacie *turtle1/cmd_vel* po otrzymaniu wiadomości o wciśnięciu klawisza.
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab1/images/rqt_graph.png)
