@@ -6,3 +6,4 @@ semestr: lato 2020
 
 ### Zadania:
 - [Zadanie 1](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/wiki/Zadanie-1)
+- [Zadanie 2](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/wiki/Zadanie-2)
