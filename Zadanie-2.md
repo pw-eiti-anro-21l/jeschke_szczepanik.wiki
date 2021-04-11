@@ -1,2 +1,24 @@
 # Zadanie 2
 [Lista zadań](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/wiki)
+
+## Uruchomienie:
+1. Robot z stawami nieruchomymi
+```
+ros2 launch lab2 robot_fixed.launch.py
+```
+2. Ruszanie stawami (wymaga 1)
+```
+ros2 launch lab2 robot.launch.py
+```
+## Sterowanie:
+Robot jest sterowany poprzez przesuwanie suwaków w okienku graficznym.
+
+## Modyfikacje robota
+### Zmiana wymiarów robota
+Aby zmienić wymiary robota, należy zmienić odpowiadające wartości w plikach params.yaml i pos_params.yaml. 
+### Zmiana pozycji robota nieruchomego
+Aby zminić pozycję robota z nieruchomymi stawami należy zmienić odpowiednie wartości w pliku pos_params.yaml.
+## Węzły
+### state_publisher
+
+### 
