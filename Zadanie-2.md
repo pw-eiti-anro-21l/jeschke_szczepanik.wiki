@@ -22,3 +22,4 @@ Aby zminić pozycję robota z nieruchomymi stawami należy zmienić odpowiednie 
 ### state_publisher
 
 ### 
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/lab2_with_xacros/lab2/images/rqt_graph.png)
