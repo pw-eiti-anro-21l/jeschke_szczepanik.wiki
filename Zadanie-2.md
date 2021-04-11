@@ -1,5 +1,11 @@
 # Zadanie 2
 [Lista zadań](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/wiki)
+## Potrzebne pakiety:
+   xacro, robot_state_publisher, joint_state_publisher_gui
+   instalacja:
+      - sudo apt-get install ros-foxy-xacro
+      - sudo apt-get install ros-foxy-robot-state-publisher
+      - sudo apt-get install ros-foxy-joint-state-publisher-gui
 
 ## Uruchomienie:
 1. Robot z stawami nieruchomymi
