@@ -28,4 +28,4 @@ Aby zminić pozycję robota z nieruchomymi stawami należy zmienić odpowiednie 
 ### state_publisher
 Węzeł odpowiedzialny za wysłanie początkowych wiadomości.
 ### 
-![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/lab2_with_xacros/lab2/images/rqt_graph.png)
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/lab2/lab2/images/graph_la2.png)
