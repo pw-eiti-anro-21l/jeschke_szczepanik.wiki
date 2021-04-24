@@ -13,9 +13,15 @@ Python:
 * python3 -m pip install mathutils
 
 ## Uruchomienie
-* Rviz ze sterowaniem
-``` ros2 launch lab3 lab3.launch```
-* Obliczanie końcówki manipulatora metodą analityczną
-``` ros2 launch lab3 non_kdl.launch```
-* Obliczanie końcówki manipulatora za pomocą KDL
-``` ros2 launch lab3 kdl.launch```
+* Rviz ze sterowaniem    
+``` 
+ros2 launch lab3 lab3.launch
+```
+* Obliczanie końcówki manipulatora metodą analityczną    
+``` 
+ros2 launch lab3 non_kdl.launch
+```
+* Obliczanie końcówki manipulatora za pomocą KDL    
+``` 
+ros2 launch lab3 kdl.launch
+```
