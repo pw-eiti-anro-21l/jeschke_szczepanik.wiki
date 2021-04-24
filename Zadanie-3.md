@@ -15,13 +15,13 @@ Python:
 ## Uruchomienie
 * Rviz ze sterowaniem    
 ``` 
-ros2 launch lab3 lab3.launch
+ros2 launch lab3 lab3.launch.py
 ```
 * Obliczanie końcówki manipulatora metodą analityczną    
 ``` 
-ros2 launch lab3 non_kdl.launch
+ros2 launch lab3 non_kdl.launch.py
 ```
 * Obliczanie końcówki manipulatora za pomocą KDL    
 ``` 
-ros2 launch lab3 kdl.launch
+ros2 launch lab3 kdl.launch.py
 ```
