@@ -25,3 +25,12 @@ ros2 launch lab3 non_kdl.launch.py
 ``` 
 ros2 launch lab3 kdl.launch.py
 ```
+
+## Opis plików źródłowych
+### non_kdl.py
+* Węzeł NONKDL_DKIN, który rozwiązuje kinematykę prostą manipulatora metodą analiztyczną bez użycia KDL
+* Subskrybuje temat wysyłany przez wezeł joint_states z wiadomością JointStates. 
+* Na podstawie parametrów tabeli DH z pliku params.yaml wyznaczana jest pozycja końcówki robota. 
+* Wynik jest publikowany ba temacue /pose_stamped_nonkdl wiadomością geometry_msgs/PoseStamped
+### kdl.py
+* Węzeł KDL_DKIN subskrybuje ten sam temat ze stanami stawów oraz publikuje tą samą wiadmość tylko że na temacie /pose_stamped_kdl
