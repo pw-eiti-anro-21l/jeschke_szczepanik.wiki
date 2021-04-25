@@ -29,8 +29,12 @@ ros2 launch lab3 kdl.launch.py
 ## Opis plików źródłowych
 ### non_kdl.py
 * Węzeł NONKDL_DKIN, który rozwiązuje kinematykę prostą manipulatora metodą analiztyczną bez użycia KDL
-* Subskrybuje temat wysyłany przez wezeł joint_states z wiadomością JointStates. 
+* Subskrybuje temat wysyłany przez wezeł joint_states z wiadomością sensor_msgs/JointStates. 
 * Na podstawie parametrów tabeli DH z pliku params.yaml wyznaczana jest pozycja końcówki robota. 
-* Wynik jest publikowany ba temacue /pose_stamped_nonkdl wiadomością geometry_msgs/PoseStamped
+* Wynik jest publikowany wiadomością **geometry_msgs/PoseStamped** na temacie **/pose_stamped_nonkdl**
 ### kdl.py
-* Węzeł KDL_DKIN subskrybuje ten sam temat ze stanami stawów oraz publikuje tą samą wiadmość tylko że na temacie /pose_stamped_kdl
+* Węzeł KDL_DKIN subskrybuje ten sam temat ze stanami stawów oraz publikuje tą samą wiadmość tylko, że na temacie /pose_stamped_kdl
+* Do obiektu klasy Chain dodawane są segmenty (Segments) złożone z elementów. Są nimi rodzaj stawu (w okół jakiej osi jest obrót) oraz położenie i orientacja układu połączonego ze stawem ( Rotation.RPY oraz Vector). Patametry tę są wczytywane z tabeli DH z pliku params.yaml
+* Stany stawów z wiadomości sensor_msgs/JointState są przekazywane do listy JntArray
+* Nastepnie solwer ChainFkSolverPos_recursive rozwiązuje zadanie kinematyki prostej. Orientacja jest przekształcana do postaci kwaternionu.
+* Pozycja końcówki robota jest publikowana wiadomością **geometry_msgs/PoseStamped** na temacie **/pose_stamped_kdl**
