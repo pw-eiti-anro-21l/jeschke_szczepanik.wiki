@@ -42,8 +42,8 @@ ros2 launch lab4 oint.launch.py
 ```
 ros2 run lab4 oint_cli <x> <y> <z> <roll> <pitch> <yaw> <czas> <typ>
 ```
-Typ może być `Linear` dla interpolacji liniowej albo `Spline` dla interpolacji funkcjami sklejanymi.
-Parametry _roll, pitch, yaw _ należy podać w radianach
+Typ może być **`Linear`** dla interpolacji liniowej albo **`Spline`** dla interpolacji funkcjami sklejanymi.
+Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Linear_interpolation.png)
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Spline_interpolation.png)
