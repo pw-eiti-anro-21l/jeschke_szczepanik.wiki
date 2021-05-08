@@ -29,7 +29,41 @@ Typ może być `Linear` dla interpolacji liniowej albo `Spline` dla interpolacji
 `θ3 ∈ <-3; 3>`    
 `czas > 0`    
 
-
+### Oint
+1. Zbudowanie pakietów
+```
+colcon build --packages-select lab4 interpolation_srv
+```
+2. Uruchomienie rviza i oint_contron_srv
+```
+ros2 launch lab4 oint.launch.py
+```
+3. Wysłanie żądania interpolacji
+```
+ros2 run lab4 oint_cli <x> <y> <z> <roll> <pitch> <yaw> <czas> <typ>
+```
+Typ może być `Linear` dla interpolacji liniowej albo `Spline` dla interpolacji funkcjami sklejanymi.
+Parametry _roll, pitch, yaw _ należy podać w radianach
 
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Linear_interpolation.png)
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Spline_interpolation.png)
+
+***
+
+### Oint
+> Wizualizacja interpolacji w przestrzeni kartezjańskiej. Widoczna linia obrazuje trajektorię układu.
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_linear_rviz.png)
+
+Przebiegi zmiennych:
+* Interpolacja liniowa
+ > Przebiegi pozycji x, y, z
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_linear_pos_plot.png)
+> Przebiegi orientacji ( wyrażonej jako kwaternion dlatego też nie są to linie proste)
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_linear_orient_plot.png)
+
+* Interpolacja krzywymi sklejanymi
+ > Przebiegi pozycji x, y, z
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_spline_pos_plot.png)
+> Przebiegi orientacji ( wyrażonej jako kwaternion )
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_spline_orient_plot.png)
+
