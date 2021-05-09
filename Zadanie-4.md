@@ -47,6 +47,14 @@ ros2 run lab4 oint_cli <x> <y> <z> <roll> <pitch> <yaw> <czas> <typ>
 Typ może być **`Linear`** dla interpolacji liniowej albo **`Spline`** dla interpolacji funkcjami sklejanymi.
 Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 
+## Działanie    
+### Jint    
+* jint.py
+* jint_control_srv.py
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/jint_nodes.png) 
+### Oint    
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_nodes.png) 
 
 ## Testy
 ### Jint
