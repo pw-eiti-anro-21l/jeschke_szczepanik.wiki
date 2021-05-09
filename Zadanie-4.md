@@ -23,11 +23,13 @@ ros2 launch lab4 jint.launch.py
 ```
 ros2 run lab4 jint_cli <θ1> <θ2> <θ3> <czas> <typ>
 ```
-Typ może być `Linear` dla interpolacji liniowej albo `Spline` dla interpolacji funkcjami sklejanymi.    
+Typ może być **`Linear`** dla interpolacji liniowej albo **`Spline`** dla interpolacji funkcjami sklejanymi.    
 `θ1 ∈ <0; 2π>`    
 `θ2 ∈ <-π; 0>`    
 `θ3 ∈ <-3; 3>`    
 `czas > 0`    
+
+***
 
 ### Oint
 1. Zbudowanie pakietów
@@ -45,9 +47,21 @@ ros2 run lab4 oint_cli <x> <y> <z> <roll> <pitch> <yaw> <czas> <typ>
 Typ może być **`Linear`** dla interpolacji liniowej albo **`Spline`** dla interpolacji funkcjami sklejanymi.
 Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 
-![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Linear_interpolation.png)
-![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Spline_interpolation.png)
 
+## Testy
+### Jint
+* Interpolacja iniowa: 
+> Wizualizacja interpolacji. Marker pokazuje trajektorię, a jego zagęszczenie mówi o szybkości końcówki robota.       
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Linear_interpolation.png)    
+Przebiegi wartości θ1, θ2, θ3:    
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Linear_interpolation_graph.png)
+
+* Interpolacja funkcjami sklejanymi:    
+> Wizualizacja interpolacji. Marker pokazuje trajektorię, a jego zagęszczenie mówi o szybkości końcówki robota.     
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Spline_interpolation.png)       
+Przebiegi wartości θ1 ,θ2, θ3:      
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Spline_interpolation_graph.png)
+   
 ***
 
 ### Oint
