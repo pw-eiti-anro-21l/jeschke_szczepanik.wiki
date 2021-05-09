@@ -51,6 +51,7 @@ Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 ### Jint    
 * jint.py
 * jint_control_srv.py
+    
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/jint_nodes.png) 
 ### Oint    
 
