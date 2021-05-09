@@ -49,12 +49,14 @@ Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 
 ## Działanie    
 ### Jint    
-* jint.py
-* jint_control_srv.py
+* **jint.py** -  plik zawierający węzeł klienta serwisu *'jint_control_srv'* obsługującego interpolację. Przy wywoływaniu w konsoli przyjmuje konieczne parametry takie jak: położenia zadane w stawach, czas oraz rodzaj interpolacji. Wyświetla informację o pomyślnie wykonanej interpolacji lub komunikat o błędzie, jeśli parametry były niepoprawne.
+* **jint_control_srv.py** - plik z węzłem rerwera serwisu  *'jint_control_srv'* obsługującym interpolację. Sprawdza, czy parametry są poprawne, jeśli tak, to publikowane są kolejne położenia stawów co okres próbkowania *rate* (domyślnie 0.1s). W tym węźle znajduje się również publisher *marker_pub*, który na temacie */marker* publikuje punkty markera. 
     
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/jint_nodes.png) 
 ### Oint    
-
+* **oint.py** - 
+* **oint_control_srv.py** - 
+    
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_nodes.png) 
 
 ## Testy
