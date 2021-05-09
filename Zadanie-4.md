@@ -50,12 +50,13 @@ Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 ## Działanie    
 ### Jint    
 * **jint.py** -  plik zawierający węzeł klienta serwisu *'jint_control_srv'* obsługującego interpolację. Przy wywoływaniu w konsoli przyjmuje konieczne parametry takie jak: położenia zadane w stawach, czas oraz rodzaj interpolacji. Wyświetla informację o pomyślnie wykonanej interpolacji lub komunikat o błędzie, jeśli parametry były niepoprawne.
-* **jint_control_srv.py** - plik z węzłem rerwera serwisu  *'jint_control_srv'* obsługującym interpolację. Sprawdza, czy parametry są poprawne, jeśli tak, to publikowane są kolejne położenia stawów co okres próbkowania *rate* (domyślnie 0.1s). W tym węźle znajduje się również publisher *marker_pub*, który na temacie */marker* publikuje punkty markera. 
+* **jint_control_srv.py** - plik z węzłem serwera serwisu  *'jint_control_srv'* obsługującym interpolację. Sprawdza, czy parametry są poprawne, jeśli tak, to publikowane są kolejne położenia stawów co okres próbkowania *rate* (domyślnie 0.1s). W tym węźle znajduje się również publisher *marker_pub*, który na temacie */marker* publikuje punkty markera. 
     
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/jint_nodes.png) 
 ### Oint    
-* **oint.py** - 
-* **oint_control_srv.py** - 
+* **oint.py** -  plik będący klientem serwisu *'oint_control_srv'* obsługującego interpolację w przestrzeni operacyjnej(kartezjańskiej). Przy wywoływaniu w konsoli przyjmuje konieczne parametry takie jak: położenie i orientacja, czas oraz rodzaj interpolacji. Wyświetla informację o pomyślnie wykonanej interpolacji lub komunikat o błędzie, jeśli parametry były niepoprawne.
+* **oint_control_srv.py** - plik z węzłem serwera *'jint_control_srv'* obsługującym interpolację. Po podaniu prawidłowych parametrów publikowane są kolejne położenia układu oraz jego orientacja poprzez PoseStamped na temacie */position* . Temat publikowany jest co okres próbkowania *rate* (domyślnie 0.1s). W tym węźle znajduje się również publisher *marker_pub*, który na temacie */path_marker* publikuje trajektorię ruchu interpolowanego układu. 
+    
     
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_nodes.png) 
 
