@@ -23,7 +23,7 @@ ros2 launch lab4 jint.launch.py
 ```
 ros2 run lab4 jint_cli <θ1> <θ2> <θ3> <czas> <typ>
 ```
-Typ może być **`Linear`** dla interpolacji liniowej albo **`Spline`** dla interpolacji funkcjami sklejanymi.    
+Typ może być **`Linear`** dla interpolacji liniowej albo **`Polynomial`** dla interpolacji wielomianem trzeciego stopnia.    
 `θ1 ∈ <0; 2π>`    
 `θ2 ∈ <-π; 0>`    
 `θ3 ∈ <-3; 3>`    
@@ -44,7 +44,7 @@ ros2 launch lab4 oint.launch.py
 ```
 ros2 run lab4 oint_cli <x> <y> <z> <roll> <pitch> <yaw> <czas> <typ>
 ```
-Typ może być **`Linear`** dla interpolacji liniowej albo **`Spline`** dla interpolacji funkcjami sklejanymi.
+Typ może być **`Linear`** dla interpolacji liniowej albo **`Polynomial`** dla interpolacji wielomianem treciego stopnia.
 Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 
 ## Działanie    
@@ -61,13 +61,13 @@ Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 
 ## Testy
 ### Jint
-* Interpolacja iniowa: 
+* Interpolacja liniowa: 
 > Wizualizacja interpolacji. Marker pokazuje trajektorię, a jego zagęszczenie mówi o szybkości końcówki robota.       
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Linear_interpolation.png)    
 Przebiegi wartości θ1, θ2, θ3:    
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Linear_interpolation_graph.png)
 
-* Interpolacja funkcjami sklejanymi:    
+* Interpolacja wielomianem trzeciego stopnia:    
 > Wizualizacja interpolacji. Marker pokazuje trajektorię, a jego zagęszczenie mówi o szybkości końcówki robota.     
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/Spline_interpolation.png)       
 Przebiegi wartości θ1 ,θ2, θ3:      
@@ -86,7 +86,7 @@ Przebiegi zmiennych:
 > Przebiegi orientacji ( wyrażonej jako kwaternion dlatego też nie są to linie proste)
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_linear_orient_plot.png)
 
-* Interpolacja krzywymi sklejanymi
+* Interpolacja wielomianem trzeciego stopnia
  > Przebiegi pozycji x, y, z
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab4/images/oint_spline_pos_plot.png)
 > Przebiegi orientacji ( wyrażonej jako kwaternion )
