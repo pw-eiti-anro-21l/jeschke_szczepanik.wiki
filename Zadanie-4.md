@@ -23,6 +23,9 @@ ros2 launch lab4 jint.launch.py
 ```
 ros2 run lab4 jint_cli <θ1> <θ2> <θ3> <czas> <typ>
 ```
+Przykładowe polecenie:
+`ros2 run lab4 jint_cli 3 -1  2 6 Polynomial`
+
 Typ może być **`Linear`** dla interpolacji liniowej albo **`Polynomial`** dla interpolacji wielomianem trzeciego stopnia.    
 `θ1 ∈ <0; 2π>`    
 `θ2 ∈ <-π; 0>`    
@@ -44,6 +47,9 @@ ros2 launch lab4 oint.launch.py
 ```
 ros2 run lab4 oint_cli <x> <y> <z> <roll> <pitch> <yaw> <czas> <typ>
 ```
+Przykładowe polecenie:
+`ros2 run lab4 oint_cli 3 4 2 1 -1 2 6 Polynomial`
+
 Typ może być **`Linear`** dla interpolacji liniowej albo **`Polynomial`** dla interpolacji wielomianem treciego stopnia.
 Parametry _roll_, _pitch_, _yaw_ należy podać w radianach
 
