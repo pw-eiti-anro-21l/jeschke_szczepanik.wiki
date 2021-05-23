@@ -46,18 +46,34 @@ Przykładowe polecenie:
 `ros2 run lab4 trajectory_cli Rectangle 0.6 0.3 6`
 
 
+***
+
 ### Wizualizacja
 
-Zadanie ruchu do punktu:
+* Zadanie ruchu do punktu:
 
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_oint_cli.png)
 
-Rysowanie prostokąta:
+* Rysowanie prostokąta:
 
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_rectangle.png)
 
-Rysowanie elipsy:
+* Rysowanie elipsy:
 
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_elipsa.png)
 
+***
 
+## Porównanie wykresów położenia
+
+* Zadanie ruchu końcówki manipulatora do punktu:
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_oint_graph.png)
+
+* Ruch po trajektorii prostokąta:
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_rectangle_graph.png)
+
+* Ruch po trajektorii elipsy:
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_ellipse_graph.png)
