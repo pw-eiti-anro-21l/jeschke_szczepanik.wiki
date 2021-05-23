@@ -25,6 +25,7 @@ ros2 launch lab5 lab5.launch.py
 ```
 ros2 run lab5 oint_cli <x> <y> <z> <czas> <typ>
 ```
+Typem interpolacji może być `Linear` lub `Polynomial`.
 Przykładowe polecenie:
 `ros2 run lab5 oint_cli 0.3 0.3 1 4 Polynomial`
 
@@ -39,9 +40,24 @@ ros2 launch lab5 lab5.launch.py
 ```
 3. Wysłanie żądania narysowania figury
 ```
-ros2 run lab5 trajectory_cli <typ> <x> <y> <z> <czas>
+ros2 run lab5 trajectory_cli <typ> <szerokość> <wysokość> <czas>
 ```
 Przykładowe polecenie:
 `ros2 run lab4 trajectory_cli Rectangle 0.6 0.3 6`
+
+
+### Wizualizacja
+
+Zadanie ruchu do punktu:
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_oint_cli.png)
+
+Rysowanie prostokąta:
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_rectangle.png)
+
+Rysowanie elipsy:
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_elipsa.png)
 
 
