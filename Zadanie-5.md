@@ -26,6 +26,7 @@ ros2 launch lab5 lab5.launch.py
 ros2 run lab5 oint_cli <x> <y> <z> <czas> <typ>
 ```
 Typem interpolacji może być `Linear` lub `Polynomial`.
+
 Przykładowe polecenie:
 `ros2 run lab5 oint_cli 0.3 0.3 1 4 Polynomial`
 
@@ -42,6 +43,8 @@ ros2 launch lab5 lab5.launch.py
 ```
 ros2 run lab5 trajectory_cli <typ> <szerokość> <wysokość> <czas>
 ```
+Typem figury może być `Rectangle` lub `Ellipse`
+
 Przykładowe polecenie:
 `ros2 run lab4 trajectory_cli Rectangle 0.6 0.3 6`
 
