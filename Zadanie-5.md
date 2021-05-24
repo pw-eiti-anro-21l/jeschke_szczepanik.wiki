@@ -77,12 +77,12 @@ Przykładowe polecenie:
 
 * Zadanie ruchu końcówki manipulatora do punktu:
 
-![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_oint_graph.png)
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_oint_graph_poprawa.png)
 
 * Ruch po trajektorii prostokąta:
 
-![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_rectangle_graph.png)
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_rectangle_graph_poprawa.png)
 
 * Ruch po trajektorii elipsy:
 
-![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_ellipse_graph.png)
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_ellipse_graph_poprawa.png)
