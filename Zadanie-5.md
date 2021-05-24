@@ -46,7 +46,7 @@ ros2 run lab5 trajectory_cli <typ> <szerokość> <wysokość> <czas>
 Typem figury może być `Rectangle` lub `Ellipse`
 
 Przykładowe polecenie:
-`ros2 run lab4 trajectory_cli Rectangle 0.6 0.3 6`
+`ros2 run lab5 trajectory_cli Rectangle 0.6 0.3 6`
 
 
 ***
