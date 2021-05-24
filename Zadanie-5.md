@@ -51,6 +51,13 @@ Przykładowe polecenie:
 
 ***
 
+## Struktura systemu
+
+![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_rqt_graph.png)
+
+
+***
+
 ### Wizualizacja
 
 * Zadanie ruchu do punktu:
@@ -86,7 +93,3 @@ Przykładowe polecenie:
 * Ruch po trajektorii elipsy:
 
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_ellipse_graph_poprawa.png)
-
-## Struktura systemu
-
-![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_rqt_graph.png)
