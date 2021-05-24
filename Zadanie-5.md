@@ -65,8 +65,14 @@ Przykładowe polecenie:
 
 ![](https://github.com/pw-eiti-anro-21l/jeschke_szczepanik/blob/main/lab5/images/lab5_elipsa.png)
 
+***    
+### Pliki    
+* **oint_control_srv.py** - plik z węzłem serwera *'oint_control_srv'* obsługującym interpolację. Po podaniu prawidłowych parametrów publikowane są kolejne położenia układu oraz jego orientacja poprzez PoseStamped na temacie */position* . Temat publikowany jest co okres próbkowania *rate* (domyślnie 0.1s). W tym węźle znajduje się również publisher *marker_pub*, który na temacie */path_marker* publikuje trajektorię ruchu interpolowanego układu.
+* **oint.py** -  plik będący klientem serwisu *'oint_control_srv'* obsługującego interpolację w przestrzeni operacyjnej(kartezjańskiej). Przy wywoływaniu w konsoli przyjmuje konieczne parametry takie jak: położenie, czas oraz rodzaj interpolacji. Wyświetla informację o pomyślnie wykonanej interpolacji lub komunikat o błędzie, jeśli parametry były niepoprawne.
+* **trajectory.py** - plik będący klientem serwisu *'oint_control_srv'* obsługującego poruszanie się po elipsie lub prostokącie. Przy wywoływaniu w konsoli przyjmuje konieczne parametry takie jak: typ kształtu, parametry kształtu (w przypadku prostokąta długości boków, a elipsy - długości półosi) oraz czas. Wyświetla informację o pomyślnie wykonanej interpolacji lub komunikat o błędzie, jeśli parametry były niepoprawne.
+* **ikin.py** - plik z węzłem subskrybującym temat */position*, oblicza analitycznie kinematykę odwrotną robota i wybiera jedną z czterech opcji, a następnie publikuje ją na temacie */joint_states*
+    
 ***
-
 ## Porównanie wykresów położenia
 
 * Zadanie ruchu końcówki manipulatora do punktu:
